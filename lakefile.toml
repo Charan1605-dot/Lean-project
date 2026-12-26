@@ -1,0 +1,5 @@
+name = "knot-lean"
+defaultTargets = ["KnotLean"]
+
+[[lean_lib]]
+name = "KnotLean"
